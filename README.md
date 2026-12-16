@@ -17,7 +17,13 @@ python -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install -r requirements.txt
 npm.cmd ci --prefix ".\微缩世界" --ignore-scripts --no-audit --no-fund
-& $py tests/check.py
+if (Test-Path -LiteralPath .git) {
+    & $py tests/check.py
+} else {
+    # 源码压缩包没有 Git 索引，先核对启动说明和可用动作。
+    & $py .\.agents\skills\miniature-world\scripts\sync_guide.py
+    & $py .\微缩世界\shoot.py studio4 act --list
+}
 ```
 
 生成一个可在浏览器打开的离线工作室。第一次构建会准备本地人物资源。用 `--cache` 指定缓存目录可将其留在当前目录内。
@@ -43,7 +49,7 @@ $take = ".\work\duet-01"
 ```powershell
 .\DXR\build-studio.ps1
 .\DXR\bin\StudioRay.exe --probe
-& $py tests/check.py --dxr --studio
+if (Test-Path -LiteralPath .git) { & $py tests/check.py --dxr --studio }
 & $py $mw studio4 preview "$take\take.mw4.json" --backend DXR --tier cinema --denoise native --samples 32 --frames 48 --cache "$take\cache" --out "$take\light"
 ```
 
