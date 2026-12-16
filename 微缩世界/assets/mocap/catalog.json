@@ -1,0 +1,162 @@
+{
+ "Male1_A1_Stand": {
+  "file": "Male1_A1_Stand.bvh.gz",
+  "source": "Male1_A1_Stand.bvh",
+  "sha256": "0f820d765d21e9748accbadfdd967e13b0ce71e182d03dc3129fc4d60b9271e2"
+ },
+ "Male1_A3_SwingArms": {
+  "file": "Male1_A3_SwingArms.bvh.gz",
+  "source": "Male1_A3_SwingArms.bvh",
+  "sha256": "c60f4da38dfc551dfa649030547e9a2aee85324bb0beceea33d494d6c71d953c"
+ },
+ "Male1_A4_LookAround": {
+  "file": "Male1_A4_LookAround.bvh.gz",
+  "source": "Male1_A4_LookAround.bvh",
+  "sha256": "0b758b20f06f9fe34e285edfb7f631913e1131941ced51e577e21a1cfc7b2d0f"
+ },
+ "Male1_A5_PickUpBox": {
+  "file": "Male1_A5_PickUpBox.bvh.gz",
+  "source": "Male1_A5_PickUpBox.bvh",
+  "sha256": "7df4b39eef1e003a85c2cca2cbb3fe9c508af31e22d59bb3fafee6b8b4f3764c"
+ },
+ "Male1_A6_LiftBox": {
+  "file": "Male1_A6_LiftBox.bvh.gz",
+  "source": "Male1_A6_LiftBox.bvh",
+  "sha256": "b2383fb417ab80b3752cdc392181d6205771f068b0938ba56638c05b348efa4b"
+ },
+ "Male1_A7_Crouch": {
+  "file": "Male1_A7_Crouch.bvh.gz",
+  "source": "Male1_A7_Crouch.bvh",
+  "sha256": "f0e269e53fb931394f915b4c555f0695bc708aada4aebfb7794181b250f9490f"
+ },
+ "Male1_A13_Skipping": {
+  "file": "Male1_A13_Skipping.bvh.gz",
+  "source": "Male1_A13_Skipping.bvh",
+  "sha256": "8066e4cedb1002f1045dd3ad6d4aeacbc3361240f792b7c54cf83e3d5b45d554"
+ },
+ "Male1_B1_StandToWalk": {
+  "file": "Male1_B1_StandToWalk.bvh.gz",
+  "source": "Male1_B1_StandToWalk.bvh",
+  "sha256": "6841f6e6182068dda2df766998fbeecd6fdc441fa997531455ac8f9f3ec5e9a4"
+ },
+ "Male1_B2_WalkToStand": {
+  "file": "Male1_B2_WalkToStand.bvh.gz",
+  "source": "Male1_B2_WalkToStand.bvh",
+  "sha256": "8a96ee08904cb1c97da4054d0bc08aabfd70d1cb3d4c52710241f49ef4cc84e6"
+ },
+ "Male1_B3_Walk": {
+  "file": "Male1_B3_Walk.bvh.gz",
+  "source": "Male1_B3_Walk.bvh",
+  "sha256": "5acbd06ab7f5f0dcaa5b70c1caeba3e972e1472050ab92f9b8846ac1c8cd034e"
+ },
+ "Male1_B17_Walk2Hop2Walk": {
+  "file": "Male1_B17_Walk2Hop2Walk.bvh.gz",
+  "source": "Male1_B17_Walk2Hop2Walk.bvh",
+  "sha256": "32782470cc24c2c6b50102d3ef141ce4d476f8e50dd7c3a05627a4a92b15700d"
+ },
+ "Male1_B18_Walk2Leap2Walk": {
+  "file": "Male1_B18_Walk2Leap2Walk.bvh.gz",
+  "source": "Male1_B18_Walk2Leap2Walk.bvh",
+  "sha256": "1b9f29cf341ce65c444d63af6e68d3f267793596d2e636a4322d5345371d71ce"
+ },
+ "Male1_B19_WalkToPickUpBox_Working": {
+  "file": "Male1_B19_WalkToPickUpBox_Working.bvh.gz",
+  "source": "Male1_B19_WalkToPickUpBox_Working.bvh",
+  "sha256": "19e879741ea853031f4bcb5d1a6ed57e2c942fc3bd62bb984a97f97c59b27d50"
+ },
+ "Male1_B20_WalkWithBox": {
+  "file": "Male1_B20_WalkWithBox.bvh.gz",
+  "source": "Male1_B20_WalkWithBox.bvh",
+  "sha256": "4a1374b550f290eec620ed43a0cf2f03a44c6c39f1eb080377edb331e790d2fb"
+ },
+ "Male1_B24_WalkToCrouch": {
+  "file": "Male1_B24_WalkToCrouch.bvh.gz",
+  "source": "Male1_B24_WalkToCrouch.bvh",
+  "sha256": "0970dfdcb13de7fb621ab06fbd9b55057a292b5c183d40176a7b9b0895aff204"
+ },
+ "Male1_C01_StandToRun": {
+  "file": "Male1_C01_StandToRun.bvh.gz",
+  "source": "Male1_C01_StandToRun.bvh",
+  "sha256": "fa6b27ef00d00b238300898287f7cbb559b28ec0cc94b773a51827fb728349aa"
+ },
+ "Male1_C02_RunToStand": {
+  "file": "Male1_C02_RunToStand.bvh.gz",
+  "source": "Male1_C02_RunToStand.bvh",
+  "sha256": "0ad2dbdfa9753f4d57a3eae73ca3592111df040dd124c2d47822bcd54a5c86a9"
+ },
+ "Male1_C03_Run": {
+  "file": "Male1_C03_Run.bvh.gz",
+  "source": "Male1_C03_Run.bvh",
+  "sha256": "90bec698aea33584e4792d581946c1452d7cad0a29a4ee2656df0e04613bb95a"
+ },
+ "Male1_C04_RunToWalk": {
+  "file": "Male1_C04_RunToWalk.bvh.gz",
+  "source": "Male1_C04_RunToWalk.bvh",
+  "sha256": "fc7fa1631e97771c33e4f245a0c6c3485b041df50cdd089999ab893b7a9c8040"
+ },
+ "Male1_C05_WalkToRun": {
+  "file": "Male1_C05_WalkToRun.bvh.gz",
+  "source": "Male1_C05_WalkToRun.bvh",
+  "sha256": "91eeb473862d4eb1fb02a545b32fac14b422bfabb56abf1d6509b2f449f01cb4"
+ },
+ "Male1_C11_RunTurnLeft90": {
+  "file": "Male1_C11_RunTurnLeft90.bvh.gz",
+  "source": "Male1_C11_RunTurnLeft90.bvh",
+  "sha256": "6d376fb649e99ca7c19240edd41182b5d79f6e514c47eb12fe163d93aa81fcdf"
+ },
+ "Male1_C17_RunTurnAround": {
+  "file": "Male1_C17_RunTurnAround.bvh.gz",
+  "source": "Male1_C17_RunTurnAround.bvh",
+  "sha256": "0bd09c31d909c2c2887adaf14890ecff1706f02feaae8b351191b476edf00fd8"
+ },
+ "Male1_C24_QuickSideStepLeft": {
+  "file": "Male1_C24_QuickSideStepLeft.bvh.gz",
+  "source": "Male1_C24_QuickSideStepLeft.bvh",
+  "sha256": "3c2735262b071ce3008b31b488f57a3ba7a51fdec965fd0a9fb590137cf135c9"
+ },
+ "Male1_C26_RunToCrouch": {
+  "file": "Male1_C26_RunToCrouch.bvh.gz",
+  "source": "Male1_C26_RunToCrouch.bvh",
+  "sha256": "2ea5561ea95de3bad834f9e91e095ff37fcc9e14f53208737f1d11a0f1f2998e"
+ },
+ "Female1_A01_Stand": {
+  "file": "Female1_A01_Stand.bvh.gz",
+  "source": "Female1_A01_Stand.bvh",
+  "sha256": "9cbbb4749b42922503fb24997d53f60d6c36b62f6c00a12d3c8a1a9cfd5987d4"
+ },
+ "Female1_A04_Look": {
+  "file": "Female1_A04_Look.bvh.gz",
+  "source": "Female1_A04_Look.bvh",
+  "sha256": "615c8f53eebd89f12b3ca30fcbb0c5c472679383f92a58405f7b1ad1fb7f5bbf"
+ },
+ "Female1_A05_PickUpBox": {
+  "file": "Female1_A05_PickUpBox.bvh.gz",
+  "source": "Female1_A05_PickUpBox.bvh",
+  "sha256": "f1f8d3415d9540f2e0137064a963068b7fcf4fc53475f60f2abbfd6552fd3026"
+ },
+ "Female1_B01_StandToWalk": {
+  "file": "Female1_B01_StandToWalk.bvh.gz",
+  "source": "Female1_B01_StandToWalk.bvh",
+  "sha256": "457380654d973564439a1fb356d0d9b3b40b7fef050e9acee7335c5a6fe9ca99"
+ },
+ "Female1_B03_Walk1": {
+  "file": "Female1_B03_Walk1.bvh.gz",
+  "source": "Female1_B03_Walk1.bvh",
+  "sha256": "10acc687217a734ed2cb06e4f8d8e842a86a0f5f6946c03db7a93f07eba5edd3"
+ },
+ "Female1_B09_WalkTurnLeft90": {
+  "file": "Female1_B09_WalkTurnLeft90.bvh.gz",
+  "source": "Female1_B09_WalkTurnLeft90.bvh",
+  "sha256": "9930bf3df5f800fae554d235c9f077cb6427b6e06e18197a95b2e74c662f2b92"
+ },
+ "Female1_C03_Run": {
+  "file": "Female1_C03_Run.bvh.gz",
+  "source": "Female1_C03_Run.bvh",
+  "sha256": "5d7cc9d93b44eccd6082f53a487b977d82c8fa8e3018a145d10480f3cad012c0"
+ },
+ "Female1_D3_ConversationGestures": {
+  "file": "Female1_D3_ConversationGestures.bvh.gz",
+  "source": "Female1_D3_ConversationGestures.bvh",
+  "sha256": "e04a5dfb68f58ef0d47bbbe062c7e021965b53d7d84c32fd43e7f0251256df66"
+ }
+}

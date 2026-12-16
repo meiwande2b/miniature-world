@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微缩世界 · 同帧对比</title>
+<style>
+:root{color-scheme:dark;--mint:#79ebce;--muted:#a1acb8;--edge:#2b333e;--slate:#151a21;--ratio:1.7778;--split:50%;font-family:"Microsoft YaHei UI",system-ui,sans-serif;background:#0e1217;color:#f3f5f8}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;overflow:hidden;font-size:14px}
+nav,header,footer,.modes,.track,.controls,.timeline,.frame{display:flex;align-items:center}
+nav{min-height:58px;padding:0 clamp(14px,3vw,74px);gap:22px;background:#12171e;border-bottom:1px solid var(--edge)}
+.brand{font-weight:bold;letter-spacing:1px;font-size:17px;white-space:nowrap;display:flex;gap:9px;align-items:center}
+nav>span{border-left:1px solid #394453;color:#d0d9e5;padding-left:20px;white-space:nowrap;font-size:13px}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--mint)}
+#links{margin-left:auto;display:flex;gap:24px}
+main{width:min(95vw,calc((100dvh - 280px)*var(--ratio)));min-width:min(86vw,620px);margin:auto;display:grid;gap:15px}
+header{justify-content:space-between;gap:20px}
+h1{font-size:clamp(18px,2.1vw,25px);line-height:1.24;margin:0 0 6px;font-weight:650}
+#facts,#stepInfo{font-size:12px;color:var(--muted);letter-spacing:.5px;font-variant-numeric:tabular-nums}
+button,select{border:1px solid #354050;background:#1b222b;color:#e7edf3;font:inherit;font-size:13px;border-radius:7px;padding:8px 14px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+button:hover{border-color:var(--mint);color:#fff}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,#picture:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.modes{background:#151b23;padding:3px;border:1px solid var(--edge);border-radius:8px}
+.modes button{padding:7px 14px;border:0;background:none;color:var(--muted);border-radius:5px}
+.modes .selected{color:var(--mint);background:#24443f}
+#picture{width:100%;aspect-ratio:var(--ratio);position:relative;background:#171e26;cursor:ew-resize;touch-action:none;overflow:hidden;user-select:none;border-radius:10px;box-shadow:0 4px 16px #0002}
+canvas{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+#one{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{position:absolute;left:var(--split);width:2px;height:100%;background:#f4faff;transform:translateX(-50%);box-shadow:0 0 5px #16192080;pointer-events:none}
+#divider b{background:#f4faff;color:#141a23;font:600 19px system-ui;letter-spacing:2px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;box-shadow:0 4px 15px #18202466;display:grid;place-items:center}
+.tag{position:absolute;top:16px;background:#111821e3;border:1px solid #d6e6fd35;padding:9px 14px;font-size:13px;border-radius:7px;line-height:1.55;white-space:nowrap;pointer-events:none}
+.tag>span{color:#b7c3d2;font-size:12px;margin-left:12px}
+#tagA{left:16px;color:var(--mint)}
+#tagB{right:16px;color:#ffd5a0}
+#notice{position:absolute;inset:0;background:#151d27;display:grid;place-items:center;padding:20px}
+[hidden]{display:none!important}
+.controls{justify-content:space-between;gap:8px}
+.timeline{display:block;padding:5px 0}
+.track{position:relative;width:100%;height:20px;margin-bottom:10px}
+.track:before,#bar{position:absolute;content:"";width:100%;height:4px;border-radius:6px;background:#34404e}
+#bar{background:var(--mint);width:0}
+#head{position:absolute;width:13px;height:13px;background:#fff;border:2px solid var(--mint);left:0;transform:translateX(-50%);border-radius:50%;box-shadow:0 0 0 4px #79ebce1c}
+#seek{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:.01;cursor:pointer;z-index:4}
+#keys{display:flex;gap:14px;align-items:center;margin:auto}
+#keys button{color:#dfbc8b;border:0;background:none;padding:7px 2px}
+#keys button:hover{color:#fff}
+#keys button:before{content:"";display:inline-block;margin:0 7px 2px 0;transform:rotate(45deg);background:#fac987;width:6px;height:6px}
+#marks{position:absolute;inset:0}
+#marks i{position:absolute;top:6px;background:#ffc473;box-shadow:0 0 1px #391d03;width:8px;height:8px;transform:translateX(-50%) rotate(45deg)}
+.frame{gap:5px}
+.frame button{font-size:20px;line-height:20px;padding:8px 11px;border:0;background:transparent}
+#play{background:var(--mint);color:#10251f;font-weight:600;min-width:74px;padding:10px 14px;font-size:14px}
+#play:hover{background:#b7ffe9}
+#read{font:13px Consolas,monospace;min-width:117px;margin-left:7px;color:#bfd5dc}
+#read b{color:white}#stepInfo{white-space:nowrap}
+footer{justify-content:center;color:#95a4b4;font-size:12px;min-height:38px;border-top:1px solid var(--edge);padding:4px 10px;text-align:center}
+video{position:fixed;top:-5px;width:2px;height:2px;pointer-events:none}
+body:fullscreen main{width:min(100vw,calc((100dvh - 200px)*var(--ratio)))}
+body:fullscreen nav,body:fullscreen footer{display:none}
+@media(min-width:1600px){main{max-width:2048px}}
+@media(min-width:961px) and (max-height:785px){main{width:min(95vw,calc((100dvh - 239px)*var(--ratio)));gap:10px}#stepInfo{display:none}nav{min-height:46px}footer{min-height:32px}.timeline{padding:1px 0}#read{min-width:90px}}
+@media(max-width:960px){nav{min-height:48px;gap:12px}#links{gap:15px}#links a{font-size:12px}
+ main{gap:10px}#stepInfo{display:none}.controls{flex-wrap:wrap}#keys{order:5;justify-content:center;width:100%;margin:3px auto}
+ .tag{padding:5px 9px;top:9px}#tagA{left:9px}#tagB{right:9px}
+}
+@media(max-width:650px){
+ main{width:95vw;min-width:0}header{flex-wrap:wrap;gap:12px}#links a:not(:first-child),nav>span{display:none}
+ #facts{font-size:11px}.controls button,.controls select{font-size:12px;padding:6px 9px}.frame button{padding:6px 8px}
+ .modes{width:100%;justify-content:space-evenly}.modes button{flex:1}#play{font-size:13px;min-width:50px;padding:8px}
+ #read{font-size:12px;min-width:79px;margin:0}.frame{gap:0}.tag{font-size:11px}.tag>span{font-size:10px;margin-left:6px}
+ #divider b{width:25px;height:25px;font-size:14px}#keys{gap:17px}
+ footer{font-size:11px;text-wrap:balance;padding:4px 21px}
+}
+@media(max-height:600px){nav,footer,#facts,#keys{display:none}main,body:fullscreen main{width:min(96vw,calc((100dvh - 145px)*var(--ratio)));min-width:0;gap:4px}header{display:none}.timeline{padding:0}.track{margin-bottom:4px}.controls{flex-wrap:nowrap}#read{min-width:auto}.controls button{padding:5px 9px}}
+@media(max-width:410px){#expand{display:none}}
+@media(max-width:359px){.tag>span{display:none}.modes button{padding:6px 9px}#read{min-width:auto}.controls{gap:5px}#keys{gap:8px}}
+@media(max-height:375px){#read,#expand{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><svg width="25" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 10 16 2 30 10 16 17.4Z" fill="#79ebce"/><path d="m2 16 14 7.4L30 16M2 22l14 7.4L30 22" stroke="#79ebce" stroke-width="2.6"/></svg>微缩世界</div><span>同帧对比</span><div id="links"></div></nav>
+<main>
+<header><div><h1 id="title"></h1><div id="facts"></div></div>
+<div class="modes"><button id="A">左侧</button><button id="AB" class="selected">拖动对比</button><button id="B">右侧</button></div></header>
+<div id="picture" tabindex="0" role="slider" aria-label="画面分界" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+ <canvas id="two"></canvas><canvas id="one"></canvas><div id="divider"><b>‹›</b></div><div id="tagA" class="tag"></div><div id="tagB" class="tag"></div><div id="notice">正在读取两条时间轴…</div>
+</div>
+<section class="timeline"><div class="track"><div id="bar"></div><span id="marks"></span><i id="head"></i><input aria-label="当前帧" id="seek" type="range" min="0" step="1"></div>
+<div class="controls">
+<div class="frame"><button id="prev" title="上一帧" aria-label="上一帧">‹</button><button id="play">播放</button><button id="next" title="下一帧" aria-label="下一帧">›</button></div>
+<div id="read"></div><div id="keys"></div><span id="stepInfo"></span>
+<select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1.0×</option></select>
+<button id="audio">静音</button><button id="expand">全屏</button>
+</div></section>
+</main>
+<footer>拖动画面看两侧差异　·　空格播放或暂停　·　左右键逐帧　·　双击恢复中线</footer>
+<video id="sourceA" playsinline preload="auto"></video><video id="sourceB" muted playsinline preload="auto"></video>
+<script>
+'use strict';
+const config=@@SETTINGS@@;
+const $=k=>document.getElementById(k),{width,height,frames,fps,labels}=config,finalIndex=frames-1;
+const vids=[$('sourceA'),$('sourceB')],out=[$('one'),$('two')];
+const contexts=out.map(c=>{c.width=width;c.height=height;return c.getContext('2d',{alpha:false})});
+const cap=(x,a,b)=>Math.max(a,Math.min(b,x));
+let current=0,started=false,playing=false,sequence=0,ready=false,mode='AB',divider=.5;
+const frameAt=t=>cap(Math.round(t*fps),0,finalIndex);
+document.title=$('title').textContent=config.title;
+document.documentElement.style.setProperty('--ratio',width/height);
+$('facts').textContent=width+' × '+height+'　/　'+fps.toFixed(3).replace(/\.?0+$/,'')+' fps　/　'+frames+' 帧　/　'+(frames/fps).toFixed(2)+' 秒';
+for(let i=0;i<2;i++){
+ const tag=$(i?'tagB':'tagA');$(i?'B':'A').textContent=tag.textContent=labels[i];
+ if(config.timings){const span=document.createElement('span');span.textContent='导出 '+config.timings[i].toLocaleString('zh-CN',{maximumFractionDigits:2})+' 秒';tag.append(span)}
+}
+for(const [text,url]of config.links){
+ let a=document.createElement('a');a.href=url;a.textContent=text;$('links').append(a)
+}
+function mark(f,text){
+ const b=document.createElement('button');b.textContent=text;b.onclick=()=>go(f);
+ b.title='第 '+(f+1)+' 帧';$('keys').append(b);
+ const q=document.createElement('i');q.style.left=f/Math.max(1,finalIndex)*100+'%';$('marks').append(q)
+}
+for(const [f,text]of config.marks)mark(f,text);
+function split(u,kind='AB'){
+ mode=kind;
+ if(kind==='AB')divider=cap(u,.008,.992);
+ const value=kind==='A'?1:kind==='B'?0:divider;
+ $('picture').style.setProperty('--split',value*100+'%');
+ $('picture').setAttribute('aria-valuenow',Math.round(value*100));
+ $('tagA').hidden=value<.16;$('tagB').hidden=value>.84;$('divider').hidden=kind!=='AB';
+ for(let id of ['A','AB','B']){$(id).classList.toggle('selected',id===mode);$(id).setAttribute('aria-pressed',id===mode)}
+}
+for(const id of ['A','AB','B'])$(id).onclick=()=>split(divider,id);
+const drag=e=>{let r=$('picture').getBoundingClientRect();split((e.clientX-r.x)/r.width)};
+$('picture').onpointerdown=e=>{$('picture').setPointerCapture(e.pointerId);drag(e)};
+$('picture').onpointermove=e=>{if($('picture').hasPointerCapture(e.pointerId))drag(e)};
+$('picture').ondblclick=()=>split(.5);
+function display(i){
+ current=i;
+ const pct=i/Math.max(1,finalIndex)*100+'%';
+ $('bar').style.width=$('head').style.left=pct;$('seek').value=i;
+ $('read').innerHTML='<b>'+String(i+1).padStart(String(frames).length,'0')+'</b> / '+frames+' 帧';
+ $('stepInfo').textContent=(i/fps).toFixed(2)+' s'
+}
+function show(i,a,b){
+ contexts[0].drawImage(a,0,0,width,height);contexts[1].drawImage(b,0,0,width,height);
+ display(i)
+}
+function fail(e){stop();$('notice').textContent='请将对比页与两个原视频保存在同一目录。'+(e?.message||'');$('notice').hidden=false}
+function stop(){
+ sequence++;playing=false;vids.forEach(v=>v.pause());
+ $('play').textContent=current===finalIndex?'重播':'播放'
+}
+function seek(v,i){
+ if(v.readyState>=2&&Math.abs(v.currentTime*fps-i-.25)<.005&&!v.seeking)return Promise.resolve();
+ return new Promise((ok,bad)=>{
+   function done(){v.removeEventListener('seeked',done);v.removeEventListener('error',die);ok()}
+   function die(){v.removeEventListener('seeked',done);bad(Error('视频定位失败'))}
+   v.addEventListener('seeked',done);v.addEventListener('error',die,{once:true});
+   v.currentTime=(i+.25)/fps
+ })
+}
+async function go(frame,poster=false){
+ if(!ready)return;
+ stop();const key=sequence,i=cap(frame,0,finalIndex);
+ started=!poster;display(i);
+ try{
+  await Promise.all(vids.map(v=>seek(v,i)));
+  if(sequence!==key)return;
+  show(i,vids[0],vids[1]);$('notice').hidden=true;
+  $('play').textContent=poster?'从头播放':i===finalIndex?'重播':'播放'
+ }catch(e){fail(e)}
+}
+function createCanvas(){let c=document.createElement('canvas');c.width=width;c.height=height;return c}
+// The two decoders have independent presentation clocks. Submit only matched frame pairs.
+const ring=[[],[]],stash=[[],[]];
+function monitor(which,key){
+ const v=vids[which];
+ function receive(_,meta){
+  if(key!==sequence||!playing)return;
+  let i=frameAt(meta.mediaTime),q=ring[which];
+  const c=stash[which].pop()||createCanvas();c.getContext('2d',{alpha:false}).drawImage(v,0,0,width,height);
+  q.push([i,c]);
+  const a=ring[0],b=ring[1];
+  while(a.length&&b.length){
+   const ia=a[0][0],ib=b[0][0];
+   if(ia===ib)show(ia,a[0][1],b[0][1]);
+   if(ia<=ib)stash[0].push(a.shift()[1]);if(ib<=ia)stash[1].push(b.shift()[1])
+  }
+  if(q.length>6)stash[which].push(q.shift()[1]);
+  if(which===0){
+   let diff=v.currentTime-vids[1].currentTime;
+   if(Math.abs(diff)>.096&&!vids[1].seeking)vids[1].currentTime=v.currentTime;
+   else if(!vids[1].seeking)vids[1].playbackRate=v.playbackRate*cap(1+diff*.8,.96,1.04)
+  }
+  if(!v.ended)v.requestVideoFrameCallback(receive)
+ }
+ v.requestVideoFrameCallback(receive)
+}
+async function toggle(){
+ if(!ready)return;
+ if(playing){await go(current);return}
+ const at=!started||current===finalIndex?0:current;
+ await go(at);
+ const key=++sequence;playing=true;$('play').textContent='暂停';
+ for(let i=0;i<2;i++){
+  for(let [,c] of ring[i])stash[i].push(c);ring[i].length=0;
+  vids[i].playbackRate=Number($('speed').value);monitor(i,key)
+ }
+ try{await Promise.all(vids.map(v=>v.play()))}catch(e){if(sequence===key)fail(e)}
+}
+$('seek').max=finalIndex;$('seek').oninput=()=>go(+$('seek').value);
+$('prev').onclick=()=>go(current-1);$('next').onclick=()=>go(current+1);
+$('play').onclick=toggle;
+$('speed').onchange=()=>{for(let v of vids)v.playbackRate=+$('speed').value};
+$('audio').onclick=()=>{$('audio').textContent=(vids[0].muted=!vids[0].muted)?'开启声音':'静音'};
+$('expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.body.requestFullscreen();
+vids[0].onended=()=>{if(playing)go(finalIndex)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)go(current)});
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  const d=e.key==='ArrowLeft'?-1:1;
+  if(e.target===$('picture')&&e.shiftKey)split(divider+d*.02);
+  else go(current+d)
+ }else if(e.code==='Space')toggle();
+ else if(e.key==='Home')go(0);else if(e.key==='End')go(finalIndex);
+ else if(e.key==='1')split(divider,'A');else if(e.key==='2')split(divider);else if(e.key==='3')split(divider,'B');
+ else return;e.preventDefault()
+});
+Promise.all(vids.map((v,i)=>new Promise((ok,bad)=>{
+ v.onloadeddata=ok;v.onerror=()=>bad(Error(labels[i]+' 读取失败。'));v.src=config.files[i]
+}))).then(()=>{ready=true;go(config.poster,true)}).catch(fail);
+</script>
+</body>
+</html>

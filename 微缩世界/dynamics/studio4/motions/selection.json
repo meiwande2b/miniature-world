@@ -1,0 +1,122 @@
+{
+  "w4": [
+    "MartialArtsWalksTurns/E4 - quick advance.c3d",
+    52,
+    282
+  ],
+  "w6": [
+    "MartialArtsWalksTurns/E6 - quick retreat.c3d",
+    214,
+    456
+  ],
+  "w7": [
+    "MartialArtsWalksTurns/E7 - super fast advance.c3d",
+    40,
+    283
+  ],
+  "w8": [
+    "MartialArtsWalksTurns/E8 - bounce.c3d",
+    86,
+    270
+  ],
+  "w9": [
+    "MartialArtsWalksTurns/E9 - side step left.c3d",
+    30,
+    228
+  ],
+  "w10": [
+    "MartialArtsWalksTurns/E10 - side step right.c3d",
+    37,
+    209
+  ],
+  "w21": [
+    "MartialArtsWalksTurns/E21 - duck left.c3d",
+    71,
+    235
+  ],
+  "w22": [
+    "MartialArtsWalksTurns/E22 - duck right.c3d",
+    6,
+    188
+  ],
+  "w15": [
+    "MartialArtsWalksTurns/E15 - block left middle.c3d",
+    51,
+    176
+  ],
+  "w16": [
+    "MartialArtsWalksTurns/E16 - block right middle.c3d",
+    42,
+    189
+  ],
+  "w17": [
+    "MartialArtsWalksTurns/E17 - block middle high.c3d",
+    45,
+    191
+  ],
+  "e2": [
+    "Male2MartialArtsPunches/E2 -  Jab right.c3d",
+    41,
+    166
+  ],
+  "e3": [
+    "Male2MartialArtsPunches/E3 -  cross left.c3d",
+    44,
+    165
+  ],
+  "e6": [
+    "Male2MartialArtsPunches/E6 -  hook right.c3d",
+    61,
+    209
+  ],
+  "e8": [
+    "Male2MartialArtsPunches/E8 - uppercut right.c3d",
+    37,
+    188
+  ],
+  "g2": [
+    "Male2MartialArtsKicks/G2 - Sidekick leading left.c3d",
+    19,
+    275
+  ],
+  "g10": [
+    "Male2MartialArtsKicks/G10-  roundhouse leading left.c3d",
+    4,
+    241
+  ],
+  "g15": [
+    "Male2MartialArtsKicks/G15-  roundhouse body right.c3d",
+    8,
+    219
+  ],
+  "g20": [
+    "Male2MartialArtsKicks/G20 -  reverse spin cresent right.c3d",
+    8,
+    234
+  ],
+  "g9b": [
+    "Male2MartialArtsKicks/G9-  roundhouse right t2.c3d",
+    17,
+    237
+  ],
+  "g3b": [
+    "Male2MartialArtsKicks/G3 - Sidekick leading right.c3d",
+    16,
+    211
+  ],
+  "extended1": [
+    "Male2MartialArtsExtended/Extended 1.c3d",
+    88,
+    717
+  ],
+  "extended2": [
+    "Male2MartialArtsExtended/Extended 2.c3d",
+    50,
+    447
+  ],
+  "d16": [
+    "Male2MartialArtsStances/D16 - switch stance and bounce.c3d",
+    150,
+    438
+  ]
+}

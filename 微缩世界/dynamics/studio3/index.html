@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="color-scheme" content="dark">
+<title>微缩世界 3.0</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<div id="shell">
+ <header class="bar">
+  <div class="brand"><svg viewBox="0 0 36 36" width="32" height="32" fill="none" aria-hidden="true"><path d="m18 2 15 8.3-15 8.4-15-8.4Z" fill="#b7fbe8"/><path d="M3 13.9 16.3 21v13L3 26.5Z" fill="#55d6bd"/><path d="M33 13.9 19.7 21v13L33 26.5Z" fill="#289d92"/><path d="m12 10 6-3.4 6 3.4-6 3.4Z" fill="#142e35"/></svg><b>微缩世界</b><span>3.0</span></div>
+  <button id="projectMenu" class="project" title="新建或切换场景"><span id="projectTitle">栈桥巡检</span><i data-i="down"></i></button>
+  <div class="toolgroup deskFiles">
+   <button id="newFile" data-icon="new" title="新建工程"><span>新建</span></button>
+   <button id="openFile" data-icon="open" title="打开工程 Ctrl O"><span>打开</span></button>
+   <button id="saveFile" data-icon="save" title="保存工程 Ctrl S"><span>保存</span></button>
+   <button id="importModel" hidden data-icon="user" title="导入人形 GLB 或角色包"><span>导入角色</span></button>
+   <input type="file" id="modelReader" accept=".glb,.bin" hidden>
+   <input id="reader" type="file" accept=".json,application/json" hidden>
+  </div>
+  <span class="space"></span>
+  <div class="toolgroup">
+   <button class="icon" id="undo" data-icon="undo" aria-label="撤销" title="撤销 Ctrl Z" disabled></button>
+   <button class="icon" id="redo" data-icon="redo" aria-label="重做" title="重做 Ctrl Shift Z" disabled></button>
+  </div>
+  <button class="icon help" id="help" data-icon="help" aria-label="操作说明" title="操作说明和许可"></button>
+  <button class="primary" id="export" data-icon="export"><span>导出</span></button>
+ </header>
+ <section class="workspace">
+  <nav id="sidebar" class="surface">
+   <div class="heading"><strong>场景层级</strong><span class="space"></span><button data-icon="search" class="icon tiny" title="查找对象" id="find"></button><button id="insert" class="icon small-add" data-icon="plus" title="添加对象"></button><button id="leftClose" data-icon="close" class="icon tiny togglePane leftToggle" title="收起场景层级" aria-label="收起场景层级"></button></div>
+   <div class="filter" hidden><input type="search" id="search" placeholder="输入对象名称"></div>
+   <div id="tree"></div>
+   <div id="assets">
+    <div class="heading"><strong>资源库</strong><span class="space"></span><button id="allAssets">全部 <i data-i="next"></i></button></div>
+    <div id="shelf"></div>
+   </div>
+  </nav>
+  <section id="viewer">
+   <div class="viewportBar">
+    <button id="objectsPanel" class="icon togglePane leftToggle" title="场景层级" data-icon="tree"></button>
+    <div id="tools" class="toolgroup">
+     <button data-tool="pick" class="icon selected" title="选择与环绕 Q" data-icon="cursor"></button>
+     <button data-tool="move" class="icon" title="平移对象 W" data-icon="move"></button>
+     <button data-tool="turn" class="icon" title="旋转对象 E" data-icon="rotate"></button>
+     <button data-tool="scale" class="icon" title="缩放道具 R" data-icon="scale"></button>
+    </div>
+    <span class="divide"></span>
+    <button id="frameObject" class="icon" data-icon="focus" title="跟随所选或居中 F"></button>
+    <button id="grid" class="icon" title="构图参考线 G" data-icon="grid"></button>
+    <button id="bones" class="icon" title="骨骼与关节 B" data-icon="bone"></button>
+    <span class="space"></span>
+    <button id="viewType" data-icon="camera" title="预览镜头轨迹"><span>摄影机</span></button>
+    <select id="detail" title="预演画质"><option value="auto">自动画质</option><option value="draft">流畅</option><option value="full">精细</option></select>
+    <button class="icon" id="capture" data-icon="shot" title="导出当前帧"></button>
+    <button class="icon" id="expand" data-icon="expand" title="放大视窗 Tab"></button>
+    <button id="propertyPanel" class="icon togglePane rightToggle" title="对象属性" data-icon="sliders"></button>
+   </div>
+   <div id="frame">
+    <div id="monitor">
+     <canvas id="screen" width="1280" height="720" tabindex="0"></canvas>
+     <canvas id="overlay"></canvas>
+     <div class="badge" id="frameBadge"><span class="dot"></span><span id="cameraLabel">主摄影机</span><em>16∶9</em></div>
+     <div id="aimHint" hidden></div>
+    </div>
+    <div id="busy"><div class="spinner"></div><span id="busyText">准备三维场景</span></div>
+    <span id="toast" hidden></span>
+   </div>
+  </section>
+  <aside id="properties" class="surface">
+   <div class="heading">
+    <strong>属性</strong><span class="space"></span>
+    <button id="duplicate" data-icon="duplicate" class="icon tiny" title="复制 Ctrl D"></button>
+    <button id="remove" data-icon="trash" class="icon tiny" title="删除所选 Delete"></button>
+    <button id="rightClose" data-icon="close" class="icon tiny togglePane rightToggle" title="收起属性" aria-label="收起属性"></button>
+   </div>
+   <div id="inspector"></div>
+   <div id="status"><button id="simStats" title="仿真结果"><span class="dot"></span><span id="statusText">本地预演</span><i data-i="next"></i></button></div>
+  </aside>
+  <section id="timeline" class="surface">
+   <div id="splitHeight" title="拖动调整时间轴高度"></div>
+   <div class="timeBar">
+    <div class="toolgroup transport">
+     <button class="icon" id="first" data-icon="first" title="回到开头 Home"></button>
+     <button class="icon" id="prev" data-icon="prevFrame" title="前一帧 ←"></button>
+     <button class="icon" id="play" data-icon="play" title="播放 / 暂停 空格"></button>
+     <button class="icon" id="next" data-icon="nextFrame" title="后一帧 →"></button>
+     <button class="icon" id="last" data-icon="last" title="跳到结尾 End"></button>
+    </div>
+    <button id="clock" class="clock" title="点击输入帧号"><b id="tc">00:00:00</b><span>/</span><em id="duration">00:06:03</em></button>
+    <button id="loop" data-icon="loop" title="循环播放" class="icon selected"></button>
+    <button id="mute" data-icon="mute" title="开启声音" class="icon"></button>
+    <select id="speed" title="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select>
+    <span class="space"></span>
+    <button id="split" class="icon" data-icon="split" title="切开动作 S"></button>
+    <button id="slow" class="icon" data-icon="speed" title="局部慢放"></button>
+    <button id="key" data-icon="key" title="在当前位置记录镜头 / 表情 / 物体位置 K"><span>打关键帧</span></button>
+    <span class="divide"></span>
+    <button id="zoomOut" data-icon="minus" class="icon tiny" title="缩小时间轴"></button><input id="zoom" type="range" min="1" max="8" step=".25" value="1" title="缩放时间轴"><button id="zoomIn" data-icon="plus" class="icon tiny" title="放大时间轴"></button>
+   </div>
+   <div class="laneShell">
+    <div id="trackLabels"></div>
+    <div id="tracks"><div id="lanes"></div></div>
+   </div>
+  </section>
+ </section>
+ <footer><span class="run"><span class="dot"></span><b>本地运行</b></span><span id="usage">拖动环绕 · 滚轮推拉 · 右键平移</span><span class="space"></span><span id="renderInfo"></span><span id="fps">30 fps</span><button id="shortcuts" data-icon="keyboard">快捷键</button></footer>
+</div>
+<dialog id="picker"><div class="dialogTitle"><strong id="pickerTitle">新建</strong><span class="space"></span><button class="icon" data-icon="close" data-close></button></div><div id="pickerBody"></div></dialog>
+<dialog id="notes"><div class="dialogTitle"><strong>微缩世界 3.0</strong><span class="space"></span><button class="icon" data-icon="close" data-close></button></div>
+ <article><h3>从一段动作开始</h3>
+ <p>从“新建”选择布景。选择角色，拖动时间轴里的片段或两侧边缘，调整起止点。在“动作”里接下一段，人物会衔接原来的位置。选择“平移”工具可把角色移走，比较同一块桥板的承载结果。场景材料和载荷仅用于动画。</p>
+ <p>环绕、平移或推拉画面，按 K 记录机位。要跟随人物，选中角色按 F。摄影机与表情都有独立的关键帧轨。双击时间轴上的关键帧可移除它。局部慢放改变出片时间，播放速度只改变观看速度。</p>
+ <p>“保存”下载可继续编辑的工程 JSON。使用相同素材包的 3.0 编辑器可重新打开。未保存时切换布景可用撤销找回。网页不上传数据。导出时保持页面开启。</p>
+ <p>角色的「动作」里可调关节联动。接上第二个动作后，可以让双脚按落脚点衔接。跟随角色时，在「主摄影机」中选择全身稳拍或人像稳拍。空间听感会跟随机位。</p>
+ <p>自研光追可选运动快门。启用后，按「画面效果」里的快门值采集三个或五个时刻。关掉时只取当前时刻。独立网页可导出光追帧。本机工作室点「光追当前帧」，可以拖动分界线与实时画面比较。</p>
+ <h3>常用快捷键</h3><div class="helpKeys">空格　播放或暂停　　← →　前后逐帧<br>Q W E R　选择、移动、旋转、缩放<br>K　加关键帧　　S　切开动作　　F　对准所选<br>B　骨架　　G　构图线　　Tab　放大视图<br>Ctrl Z　撤销　　Ctrl Shift Z　重做<br>Ctrl S　保存　　Ctrl O　打开　　Ctrl D　复制</div>
+ <h3>素材与许可</h3>@@CREDITS@@</article>
+</dialog>
+<input hidden id="attach" type="file" accept=".json,application/json">
+<script>
+window.addEventListener('error',e=>{
+ if(window.miniWorld?.ready)return;
+ const note=window.previewFailure=e.message||'三维场景初始化失败，请检查浏览器与显卡加速设置。';
+ const el=document.getElementById('busyText');if(el)el.textContent=note
+});
+</script>
+<script>@@RUNTIME@@</script>
+<script>@@DATA@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

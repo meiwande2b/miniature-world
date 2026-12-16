@@ -1,0 +1,12 @@
+* -text
+# The exporter hashes sources and assets byte for byte. Keep them unchanged.
+*.png binary
+*.jpg binary
+*.hdr binary
+*.webp binary
+*.wav binary
+*.glb binary
+*.gz binary
+*.obj -diff
+*.mhw -diff
+*.mhclo -diff

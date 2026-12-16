@@ -1,0 +1,155 @@
+{
+  "format": "MiniatureStudio",
+  "version": 4,
+  "name": "越线",
+  "fps": 30,
+  "frames": 186,
+  "preset": "act",
+  "stage": {},
+  "units": [
+    {
+      "id": "actor1",
+      "kind": "human",
+      "name": "沈青",
+      "model": "chalk",
+      "position": [
+        -0.715,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "visible": true,
+      "shots": [
+        {
+          "id": "move-1",
+          "action": "portrait",
+          "at": 0,
+          "from": 0,
+          "speed": 1,
+          "frames": 186,
+          "blend": 9,
+          "turn": 0,
+          "plant": true
+        }
+      ],
+      "reaction": "off",
+      "articulation": 0,
+      "power": 1,
+      "second": 1.6,
+      "iris": "brown",
+      "glow": 0,
+      "face": "source",
+      "expression": 1,
+      "faces": [],
+      "arms": [],
+      "hat": "none",
+      "accent": 16102716,
+      "garment": 16777215,
+      "hidden": false,
+      "performance": {}
+    },
+    {
+      "id": "actor2",
+      "kind": "human",
+      "name": "梁骁",
+      "model": "lacquer",
+      "position": [
+        0.715,
+        0,
+        0
+      ],
+      "yaw": 180,
+      "visible": true,
+      "shots": [
+        {
+          "id": "move-2",
+          "action": "portrait",
+          "at": 0,
+          "from": 0,
+          "speed": 1,
+          "frames": 186,
+          "blend": 9,
+          "turn": 0,
+          "plant": true
+        }
+      ],
+      "reaction": "off",
+      "articulation": 0,
+      "power": 1,
+      "second": 1.6,
+      "iris": "brown",
+      "glow": 0,
+      "face": "source",
+      "expression": 1,
+      "faces": [],
+      "arms": [],
+      "hat": "none",
+      "accent": 16102716,
+      "garment": 16777215,
+      "hidden": false,
+      "performance": {}
+    }
+  ],
+  "camera": {
+    "yaw": -1.371828792067543,
+    "pitch": 0.0942477796076938,
+    "dist": 5.113,
+    "pan": [
+      -0.048,
+      0.012,
+      0.898
+    ],
+    "mm": 46,
+    "anchor": "world",
+    "fstop": 2.58,
+    "scale": 2.35,
+    "focus": 0,
+    "keys": [],
+    "tracking": 1,
+    "framing": "off"
+  },
+  "look": {
+    "look": "studio",
+    "exposure": -0.48,
+    "key": 0.855,
+    "fill": 0.473,
+    "rim": 1.42,
+    "contrast": 1.08,
+    "saturation": 1.05,
+    "vignette": 0.357,
+    "azimuth": -55,
+    "elevation": 32,
+    "ground": "dark",
+    "fog": 0.019,
+    "bloom": 0.242,
+    "grain": 0,
+    "softness": 1.466
+  },
+  "scenery": "studio",
+  "environment": true,
+  "effects": {
+    "water": false,
+    "dust": false,
+    "mist": 0,
+    "ao": 1.24,
+    "dof": 0.835,
+    "shutter": 0.28,
+    "trail": 1,
+    "grain": 0
+  },
+  "sound": {
+    "level": 0.928,
+    "foley": 1.005,
+    "ambience": 0.245,
+    "fx": 0.87,
+    "reverb": 0.229,
+    "space": 0.8
+  },
+  "tempo": null,
+  "frame": 17,
+  "studioSet": "pavilion",
+  "closeup": true,
+  "bayLight": 1.0,
+  "clockOffset": 0,
+  "parkedPad": false
+}

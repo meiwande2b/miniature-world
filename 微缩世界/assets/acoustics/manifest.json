@@ -1,0 +1,814 @@
+{
+ "bubble_01.ogg": {
+  "trim_samples": 0,
+  "length": 26333,
+  "digest": "1d03d72347019be889280efc6de5ca5ea439d0b24b235e6db87e5bf7583ecb2b"
+ },
+ "bubble_02.ogg": {
+  "trim_samples": 1948,
+  "length": 12546,
+  "digest": "7992a1a4637ea727b177b3edbc086ec280167d67a8fad010bb8fb58893b2e2f2"
+ },
+ "bubble_03.ogg": {
+  "trim_samples": 1058,
+  "length": 23714,
+  "digest": "6189106305ab917f1a260b66a74380ed7d6e5be0fb4f5eba3ac93aeb89d9b7ca"
+ },
+ "footstep_concrete_000.ogg": {
+  "trim_samples": 0,
+  "length": 4023,
+  "digest": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+ },
+ "footstep_concrete_001.ogg": {
+  "trim_samples": 0,
+  "length": 4300,
+  "digest": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d"
+ },
+ "footstep_concrete_002.ogg": {
+  "trim_samples": 0,
+  "length": 4259,
+  "digest": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13"
+ },
+ "footstep_concrete_003.ogg": {
+  "trim_samples": 0,
+  "length": 4133,
+  "digest": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b"
+ },
+ "footstep_concrete_004.ogg": {
+  "trim_samples": 0,
+  "length": 3928,
+  "digest": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e"
+ },
+ "footstep_wood_000.ogg": {
+  "trim_samples": 0,
+  "length": 4327,
+  "digest": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e"
+ },
+ "footstep_wood_001.ogg": {
+  "trim_samples": 0,
+  "length": 4024,
+  "digest": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462"
+ },
+ "footstep_wood_002.ogg": {
+  "trim_samples": 0,
+  "length": 4164,
+  "digest": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd"
+ },
+ "footstep_wood_003.ogg": {
+  "trim_samples": 0,
+  "length": 3859,
+  "digest": "2a68a083daa9eda08fed0ea5da5280dfbe0de226196c576be02f95259dd139d9"
+ },
+ "footstep_wood_004.ogg": {
+  "trim_samples": 0,
+  "length": 3776,
+  "digest": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441"
+ },
+ "impactGeneric_light_000.ogg": {
+  "trim_samples": 0,
+  "length": 5128,
+  "digest": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb"
+ },
+ "impactGeneric_light_001.ogg": {
+  "trim_samples": 0,
+  "length": 5501,
+  "digest": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa"
+ },
+ "impactGeneric_light_002.ogg": {
+  "trim_samples": 0,
+  "length": 6155,
+  "digest": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3"
+ },
+ "impactGeneric_light_003.ogg": {
+  "trim_samples": 0,
+  "length": 6091,
+  "digest": "0e8896706130f6bc88cdf1f0157aaacdbe88dce86cf0330f9136e44eb1209e81"
+ },
+ "impactGeneric_light_004.ogg": {
+  "trim_samples": 0,
+  "length": 5924,
+  "digest": "f906fa3a37acc4372787b496efcedefa2856045d5ec9456a3bd6c303c0eabb41"
+ },
+ "impactGlass_heavy_000.ogg": {
+  "trim_samples": 0,
+  "length": 11440,
+  "digest": "b44b39a940e8948e74b9bd3776bff980df43cf220abdaf0d467dc4c43c0244a5"
+ },
+ "impactGlass_heavy_001.ogg": {
+  "trim_samples": 0,
+  "length": 9695,
+  "digest": "58686e0e562612cc566791844a10e269f8d1921f4766c14ba43976fd0a429f4e"
+ },
+ "impactGlass_heavy_002.ogg": {
+  "trim_samples": 0,
+  "length": 11340,
+  "digest": "4978654ac840ad519692d5d5ba48a8101cabce13b9a577be73ad589185e5e9ed"
+ },
+ "impactGlass_heavy_003.ogg": {
+  "trim_samples": 0,
+  "length": 8095,
+  "digest": "aed07b154f24410c17e5262bbef832842fb275d41fe297f721af7501d0e9c23a"
+ },
+ "impactGlass_heavy_004.ogg": {
+  "trim_samples": 0,
+  "length": 11034,
+  "digest": "c7742b0e33c1733ddaf902aa68464a4f5364e4d4cb6ff11b76a7aa4151a138dd"
+ },
+ "impactGlass_light_000.ogg": {
+  "trim_samples": 0,
+  "length": 6590,
+  "digest": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f"
+ },
+ "impactGlass_light_001.ogg": {
+  "trim_samples": 0,
+  "length": 6756,
+  "digest": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+ },
+ "impactGlass_light_002.ogg": {
+  "trim_samples": 0,
+  "length": 7134,
+  "digest": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d"
+ },
+ "impactGlass_light_003.ogg": {
+  "trim_samples": 0,
+  "length": 6456,
+  "digest": "765290ce32fa108c939a0dbd6fbacbcd05abde622b57b708eb8a64058ef4225a"
+ },
+ "impactGlass_light_004.ogg": {
+  "trim_samples": 0,
+  "length": 6814,
+  "digest": "f535b7cb7835400d8d28bcf9e1cf047ce3c0eb7a6456bdb1a4a27acbec1ed2cb"
+ },
+ "impactMetal_heavy_000.ogg": {
+  "trim_samples": 0,
+  "length": 6980,
+  "digest": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831"
+ },
+ "impactMetal_heavy_001.ogg": {
+  "trim_samples": 0,
+  "length": 8243,
+  "digest": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae"
+ },
+ "impactMetal_heavy_002.ogg": {
+  "trim_samples": 0,
+  "length": 5492,
+  "digest": "b914c8f1eb7c0f34bb165d7c77f4be0351f6be0660c13c53e65424e262e2c093"
+ },
+ "impactMetal_heavy_003.ogg": {
+  "trim_samples": 0,
+  "length": 7097,
+  "digest": "b0f2ba4dabde9a87eb9c188a19d31e0c2300fd321adeba08d3b9b8aa011d7037"
+ },
+ "impactMetal_heavy_004.ogg": {
+  "trim_samples": 0,
+  "length": 6284,
+  "digest": "6d65b463c0555dd5be16b8db6d2cbe23a94e07a4637779b8ad17d0db3e500a87"
+ },
+ "impactMetal_medium_000.ogg": {
+  "trim_samples": 0,
+  "length": 8013,
+  "digest": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003"
+ },
+ "impactMetal_medium_001.ogg": {
+  "trim_samples": 0,
+  "length": 5566,
+  "digest": "e8a9eaba7c4d27422e4eeb3e6c7100d5d7dc0f83e005efc98c960adcc5265337"
+ },
+ "impactMetal_medium_002.ogg": {
+  "trim_samples": 0,
+  "length": 4742,
+  "digest": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548"
+ },
+ "impactMetal_medium_003.ogg": {
+  "trim_samples": 0,
+  "length": 7481,
+  "digest": "2a185e2e57211d02c1bdd33b872d6b6a2fe83e6c14f4e56f426a95e717acf08e"
+ },
+ "impactMetal_medium_004.ogg": {
+  "trim_samples": 0,
+  "length": 4692,
+  "digest": "03e10f800199c7166208e41c11cf4acfac6cc265467f02357da71972bc967295"
+ },
+ "impactPlank_medium_000.ogg": {
+  "trim_samples": 0,
+  "length": 7995,
+  "digest": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f"
+ },
+ "impactPlank_medium_001.ogg": {
+  "trim_samples": 0,
+  "length": 8785,
+  "digest": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4"
+ },
+ "impactPlank_medium_002.ogg": {
+  "trim_samples": 0,
+  "length": 9541,
+  "digest": "f6a14da45994229676b4f29e6a35f504b5c2ec2b8166fb1a3b1aa004bc6911ef"
+ },
+ "impactPlank_medium_003.ogg": {
+  "trim_samples": 0,
+  "length": 8259,
+  "digest": "0602a7b3eab5f53484f10fe775ee4204e7a2ba9703c886b302e012f7f6fab8de"
+ },
+ "impactPlank_medium_004.ogg": {
+  "trim_samples": 0,
+  "length": 8280,
+  "digest": "6a51318c1c63821ea757622b57fafbf44c16c28129f6d39406a784260d87c447"
+ },
+ "impactSoft_heavy_000.ogg": {
+  "trim_samples": 0,
+  "length": 15881,
+  "digest": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1"
+ },
+ "impactSoft_heavy_001.ogg": {
+  "trim_samples": 0,
+  "length": 17650,
+  "digest": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6"
+ },
+ "impactSoft_heavy_002.ogg": {
+  "trim_samples": 0,
+  "length": 18933,
+  "digest": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563"
+ },
+ "impactSoft_heavy_003.ogg": {
+  "trim_samples": 0,
+  "length": 18527,
+  "digest": "d00286a2dc62ee5cb4d42bf56120e7050a855f69e655fc1294410aadd337eba3"
+ },
+ "impactSoft_heavy_004.ogg": {
+  "trim_samples": 0,
+  "length": 16570,
+  "digest": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0"
+ },
+ "impactTin_medium_000.ogg": {
+  "trim_samples": 0,
+  "length": 7479,
+  "digest": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd"
+ },
+ "impactTin_medium_001.ogg": {
+  "trim_samples": 0,
+  "length": 5949,
+  "digest": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6"
+ },
+ "impactTin_medium_002.ogg": {
+  "trim_samples": 0,
+  "length": 5820,
+  "digest": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4"
+ },
+ "impactTin_medium_003.ogg": {
+  "trim_samples": 0,
+  "length": 5774,
+  "digest": "0d18737d93ba7aa0669f751094cbc1671bbebac4fe207783922938ce75e24334"
+ },
+ "impactTin_medium_004.ogg": {
+  "trim_samples": 0,
+  "length": 6656,
+  "digest": "fd53e24efec3d5c1cee5a46fee70f97efd4bd01e53ac5d9b5f3b6719dfe9f5aa"
+ },
+ "impactWood_heavy_000.ogg": {
+  "trim_samples": 0,
+  "length": 9623,
+  "digest": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d"
+ },
+ "impactWood_heavy_001.ogg": {
+  "trim_samples": 0,
+  "length": 9438,
+  "digest": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015"
+ },
+ "impactWood_heavy_002.ogg": {
+  "trim_samples": 0,
+  "length": 9227,
+  "digest": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4"
+ },
+ "impactWood_heavy_003.ogg": {
+  "trim_samples": 0,
+  "length": 8971,
+  "digest": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0"
+ },
+ "impactWood_heavy_004.ogg": {
+  "trim_samples": 0,
+  "length": 8553,
+  "digest": "2c647ae6bd29c72ae2523f7e16e325d8d331b75cc99ab4f637c48a0e11c34677"
+ },
+ "impactWood_light_000.ogg": {
+  "trim_samples": 0,
+  "length": 4959,
+  "digest": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3"
+ },
+ "impactWood_light_001.ogg": {
+  "trim_samples": 0,
+  "length": 4895,
+  "digest": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f"
+ },
+ "impactWood_light_002.ogg": {
+  "trim_samples": 0,
+  "length": 4960,
+  "digest": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc"
+ },
+ "impactWood_light_003.ogg": {
+  "trim_samples": 0,
+  "length": 4802,
+  "digest": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004"
+ },
+ "impactWood_light_004.ogg": {
+  "trim_samples": 0,
+  "length": 4762,
+  "digest": "e10009f67ddaeb3a59a3e1129cfc1615d84ba60ab578eae07e7092ac223f099c"
+ },
+ "loop_water_01.ogg": {
+  "trim_samples": 0,
+  "length": 162263,
+  "digest": "11ebdc63e0178f4de48167570e51a60a9ce968451ce60ff49a3c1faceabf1e0b"
+ },
+ "loop_water_02.ogg": {
+  "trim_samples": 0,
+  "length": 336678,
+  "digest": "2a39d9c6d3069e94f15b092f15bcfac7de54ca1bdc7c0b9a02b151bda6f3a29d"
+ },
+ "loop_water_03.ogg": {
+  "trim_samples": 0,
+  "length": 169973,
+  "digest": "39b165ed0b2eda87e8db6176d8c3f4c7eb791e009d83481a2b4d7483c725d818"
+ },
+ "splash1_0.wav": {
+  "trim_samples": 26333,
+  "length": 38019,
+  "digest": "e45d466f7e63e5d566f8a822a7a1a3f7d5131319d17ca0436dcc615b251e9277"
+ },
+ "splash2_0.wav": {
+  "trim_samples": 32239,
+  "length": 48848,
+  "digest": "ad9472b711666de2d43c3b102d155a5d1118b1fcd0ecd29cb63177256ab63f31"
+ },
+ "splash_01.ogg": {
+  "trim_samples": 1887,
+  "length": 42631,
+  "digest": "156f4df0fa1a552d1c4e451284a55000417ea871954dc4b5e0d4302a49e228a8"
+ },
+ "splash_02.ogg": {
+  "trim_samples": 512,
+  "length": 28194,
+  "digest": "eab0bb4bc01386528ba1e6244c6fd8940ee8d3c91ddb9e9cfea186e8560e04de"
+ },
+ "splash_03.ogg": {
+  "trim_samples": 1130,
+  "length": 25288,
+  "digest": "ae2cff9a47934ece590dda45ff18acf89c5c98cb5497ce71c50b3a315b225a94"
+ },
+ "splash_04.ogg": {
+  "trim_samples": 394,
+  "length": 36615,
+  "digest": "58dddea3843b89e9504e6f174ea49cd061b1002bb6ae8a94f358409fabb8340a"
+ },
+ "splash_05.ogg": {
+  "trim_samples": 1055,
+  "length": 35217,
+  "digest": "7aeaf4ac236629cf71042f56592ffc50e36f552df12c8442600839ce10156ca3"
+ },
+ "splash_06.ogg": {
+  "trim_samples": 257,
+  "length": 18801,
+  "digest": "3581e5bee7307cbe6be17715714029259685ba283cb3423938378506b386afb4"
+ },
+ "splash_07.ogg": {
+  "trim_samples": 764,
+  "length": 53781,
+  "digest": "307e6ea8d4ed122d1f54377437194daf4c2d6103d3a04dd9128c3d7a342d46b8"
+ },
+ "splash_08.ogg": {
+  "trim_samples": 1184,
+  "length": 24535,
+  "digest": "fd4c9c8fbfe4ac7348644918a73b1d004b037bac3ef24a1303549b705624828a"
+ },
+ "splash_09.ogg": {
+  "trim_samples": 275,
+  "length": 10787,
+  "digest": "123f78e6bef82b5dfb24f0a93f759b309bd12b21d05905ab401756fc588a31dc"
+ },
+ "splash_10.ogg": {
+  "trim_samples": 370,
+  "length": 11525,
+  "digest": "69ec352dc6c0ea4691435e692063f903c98e5292579ba71297d4fbdb51c33649"
+ },
+ "splash_11.ogg": {
+  "trim_samples": 558,
+  "length": 50847,
+  "digest": "408bd00463f8aba63b470c424b90672c71e8b8596d2cbc23b0d467752b18199a"
+ },
+ "splash_12.ogg": {
+  "trim_samples": 1848,
+  "length": 24330,
+  "digest": "59d425f60046afd9c4ea15e85037bcc4e4a0172b5d267852ab1b0571d06d5604"
+ },
+ "splash_13.ogg": {
+  "trim_samples": 138,
+  "length": 29491,
+  "digest": "10bf42f906ea0366c2091405b7d355e74a496b1fe1c4bd40d8965d703c0db2d7"
+ },
+ "splash_14.ogg": {
+  "trim_samples": 364,
+  "length": 21838,
+  "digest": "018984c8e03488b65d4c2dd6e08a9c2115b395ded80cf7209f893e7e664c5d0e"
+ },
+ "splash_15.ogg": {
+  "trim_samples": 581,
+  "length": 18408,
+  "digest": "9b0ef483f0d8939199c10ecf26d952fda92637cb7e1f323decb9388a07a79b03"
+ },
+ "bfh1_breaking_01.ogg": {
+  "trim_samples": 0,
+  "length": 48794,
+  "digest": "a714412c46a3409b0de3f10c681f780f534eb81b4b95522ab1f666ec3cbcf900"
+ },
+ "bfh1_breaking_02.ogg": {
+  "trim_samples": 762,
+  "length": 12573,
+  "digest": "ca1807a8008c74472042b8e1cc06ad723e00ff80a603879ebd7c2e5ba08573c4"
+ },
+ "bfh1_breaking_03.ogg": {
+  "trim_samples": 602,
+  "length": 19782,
+  "digest": "3ad487a133b2d9641c92f8d7041c23f4e342eb6e5f89cdf35348c2486c25f1f1"
+ },
+ "bfh1_glass_breaking_01.ogg": {
+  "trim_samples": 260,
+  "length": 21671,
+  "digest": "438c45398ee77a40d5cc6ffcc59db0cdc709dc6d0521da5e2896b4afc19fcacb"
+ },
+ "bfh1_glass_breaking_02.ogg": {
+  "trim_samples": 0,
+  "length": 16944,
+  "digest": "35dcb1dc69338bad745e1cd56c676d04e4afb6687b9aa6d05ba83a255252747b"
+ },
+ "bfh1_glass_breaking_03.ogg": {
+  "trim_samples": 0,
+  "length": 29432,
+  "digest": "065edd6caeb5846fa9cddbaeacbabcdea834e7c42182ff98297f2e49f126cc25"
+ },
+ "bfh1_glass_breaking_04.ogg": {
+  "trim_samples": 1001,
+  "length": 30572,
+  "digest": "b5038806325fa2f336a70cfb72c643d6eaa6e69df084988d4c63d65a0123000c"
+ },
+ "bfh1_glass_breaking_05.ogg": {
+  "trim_samples": 0,
+  "length": 18728,
+  "digest": "9e788240282b05f4fd70414b133ab43f9f0c82e36f4879f7eefc9ed062850574"
+ },
+ "bfh1_glass_breaking_06.ogg": {
+  "trim_samples": 0,
+  "length": 36653,
+  "digest": "5dad395c21e85d0750be4b1f9c110aeba366ee5da0dadae8c307497e0a4b4c0d"
+ },
+ "bfh1_glass_falling_01.ogg": {
+  "trim_samples": 623,
+  "length": 14576,
+  "digest": "444d1d351eada5c0b8849420dd09fcd95024e28fc7423b3f41effd0df1729337"
+ },
+ "bfh1_glass_falling_02.ogg": {
+  "trim_samples": 51,
+  "length": 38958,
+  "digest": "27d1c4f6ded6aab19ce3c573139c65ed756719d6e200ca08bd387d499e27e6e0"
+ },
+ "bfh1_glass_falling_03.ogg": {
+  "trim_samples": 943,
+  "length": 23048,
+  "digest": "60311be4cc96c38de5d79377a5506977528f6c5830557ea5454003e558fc53f1"
+ },
+ "bfh1_glass_falling_04.ogg": {
+  "trim_samples": 623,
+  "length": 24557,
+  "digest": "09c9e3e4b6b3ca5641a820a8709916f7d8ccc66611ac8c2b12f706409a1c2e29"
+ },
+ "bfh1_glass_hit_01.ogg": {
+  "trim_samples": 115,
+  "length": 9693,
+  "digest": "eb32d258cb72a304a3571fb0849f4b89c212cf21f434aad304bfb7eacfe9cb49"
+ },
+ "bfh1_glass_hit_02.ogg": {
+  "trim_samples": 0,
+  "length": 11880,
+  "digest": "451e56c4c581305c985ad58ca1e6b15cd7562a5ff1b2a49d66a732fec0ca9a0b"
+ },
+ "bfh1_rock_breaking_01.ogg": {
+  "trim_samples": 324,
+  "length": 22653,
+  "digest": "970cac3139e1530009ca87f8ee0dd800dc4da61917a5e62bdc83d475a9bf4da7"
+ },
+ "bfh1_rock_breaking_02.ogg": {
+  "trim_samples": 0,
+  "length": 40571,
+  "digest": "3e06b794511f693b6aaca5eee1d47491bab74d814746a68de6c8bf4eec744ccc"
+ },
+ "bfh1_rock_breaking_03.ogg": {
+  "trim_samples": 0,
+  "length": 21000,
+  "digest": "a4f7a3ccebff4e8211b6aa146b8ff708bdea1c4e41115ab3b8a0d0c33094d6ee"
+ },
+ "bfh1_rock_falling_01.ogg": {
+  "trim_samples": 521,
+  "length": 35949,
+  "digest": "9e58d2d3302c1bad27267cef6a2b3b47bb636f49f77d8e4b986ac81a26e80d7b"
+ },
+ "bfh1_rock_falling_02.ogg": {
+  "trim_samples": 52,
+  "length": 14544,
+  "digest": "c8421825c5e08e4bf4ed290232963aeffcf4e179c28d33a6714c5fb9704f799f"
+ },
+ "bfh1_rock_falling_03.ogg": {
+  "trim_samples": 2998,
+  "length": 31070,
+  "digest": "16080f9bc90924b0e4ede52922529e30e34e72af32a505b39bdfc5ebcbb9248c"
+ },
+ "bfh1_rock_falling_04.ogg": {
+  "trim_samples": 330,
+  "length": 9257,
+  "digest": "a60fb182abebc50819d4794adbed365c940219307b713c3224d93b7f384635e9"
+ },
+ "bfh1_rock_falling_05.ogg": {
+  "trim_samples": 667,
+  "length": 15123,
+  "digest": "5ccb5d99ae33341d9f80fe760174182f0d2d98477b8340ee51d3f7de31279693"
+ },
+ "bfh1_rock_falling_06.ogg": {
+  "trim_samples": 257,
+  "length": 9077,
+  "digest": "73142e5b167bc8c3660f13e1282926139b52647af0305d0934f7c96aef7d8e75"
+ },
+ "bfh1_rock_falling_07.ogg": {
+  "trim_samples": 0,
+  "length": 13361,
+  "digest": "66a659f0082ab3a282804a3ce5c42f096d41706fff1fa24a5328905fe41883fc"
+ },
+ "bfh1_rock_falling_08.ogg": {
+  "trim_samples": 0,
+  "length": 14667,
+  "digest": "bb0f1bc082d00921eb08418eb7db4ce20ecadc4b0e4b58421e51f12b9dcbc2cb"
+ },
+ "bfh1_rock_falling_09.ogg": {
+  "trim_samples": 89,
+  "length": 23950,
+  "digest": "3a85c1110c4c67837270ad78b8679a8afb48a1bad3ee6351ef4e360f28fa6096"
+ },
+ "bfh1_rock_hit_01.ogg": {
+  "trim_samples": 0,
+  "length": 4250,
+  "digest": "a9c0d7e562bdcc7619bb100206305ac2300f9bb7e4533bdfbae46da4289fe994"
+ },
+ "bfh1_wood_breaking_01.ogg": {
+  "trim_samples": 502,
+  "length": 7881,
+  "digest": "24e84b95c0fc94a1a5fb9e04edcdabbbfed987e787fcbd9c55c4651ced5c37f8"
+ },
+ "bfh1_wood_breaking_02.ogg": {
+  "trim_samples": 1041,
+  "length": 5765,
+  "digest": "6ff0b54f0efd9e0c87b6bfb0870b79f2d4328080c70da6824110460fcc1872c2"
+ },
+ "bfh1_wood_breaking_03.ogg": {
+  "trim_samples": 185,
+  "length": 14327,
+  "digest": "0d230f703fe558b61e93cbd4d7cc6ebb5b73e752bcdd13f5c4347c013b405ca7"
+ },
+ "bfh1_wood_breaking_04.ogg": {
+  "trim_samples": 873,
+  "length": 11272,
+  "digest": "11b697d90021f7e1639bb26c61465aa9bc03838a7b605d917a638dd92ee40ce8"
+ },
+ "bfh1_wood_falling_01.ogg": {
+  "trim_samples": 595,
+  "length": 29618,
+  "digest": "36e5d8905268c641c3d391c10f0297b9c46ba30d3b551e24d59eafcf33643a10"
+ },
+ "bfh1_wood_falling_02.ogg": {
+  "trim_samples": 166,
+  "length": 13923,
+  "digest": "8f72d144e2cd9058ee8e81ff6f27f936e5d33008b3580d6b6c02d58fa4268a59"
+ },
+ "bfh1_wood_hit_01.ogg": {
+  "trim_samples": 115,
+  "length": 5958,
+  "digest": "841caeb101eeaebcb88afed9cd64db0de1b00c7f3b06835daefaabc95b970337"
+ },
+ "bfh1_wood_hit_02.ogg": {
+  "trim_samples": 0,
+  "length": 11262,
+  "digest": "16851c45e3d7add9f7ff8fe18d7b43e2d7d368b9bd1260d198127851b17af6d7"
+ },
+ "bfh1_wood_hit_03.ogg": {
+  "trim_samples": 0,
+  "length": 11256,
+  "digest": "3b9f304e4de3a54624cfa9e2b2326cfe4c202d3e368dd899e7dacb0d0be78f57"
+ },
+ "cloth.ogg": {
+  "trim_samples": 13872,
+  "length": 1264162,
+  "digest": "897c0937041afdf3581427b80a7546f99d219d0008e12ff5500c2afdfa4b7a1e"
+ },
+ "shards.wav": {
+  "trim_samples": 0,
+  "length": 46527,
+  "digest": "37d29069c885afe3f7ca639293fa679fb6511a6a1e54316f0e403e4493f502b3"
+ },
+ "sole01.ogg": {
+  "trim_samples": 0,
+  "length": 7388,
+  "digest": "33c9bef5e8aeb1069455699a34a0c5e1ef1787fd3f61594b0859d7e6bb9f9dec"
+ },
+ "sole02.ogg": {
+  "trim_samples": 0,
+  "length": 8098,
+  "digest": "f05396c807eb8eaecffb2a1ead611ec971c5a7914d1d081c91d7796e852692a2"
+ },
+ "sole03.ogg": {
+  "trim_samples": 0,
+  "length": 15202,
+  "digest": "9817cc93897ed1de5da87675b26be4196bfda3daa6f1de9dc4398a68d250cdb9"
+ },
+ "sole04.ogg": {
+  "trim_samples": 0,
+  "length": 15984,
+  "digest": "b373ff981e44d6f7ba2291225a4803078771029615ed81606136fdb9599906d5"
+ },
+ "sole05.ogg": {
+  "trim_samples": 0,
+  "length": 15060,
+  "digest": "f1b4893dd3cebe23438567a0dcaf047848a52b594e7eb03e5c212d99e83d2298"
+ },
+ "sole06.ogg": {
+  "trim_samples": 0,
+  "length": 11792,
+  "digest": "39147cc1b98abb4b5378ad07b15d50d18f2aa0f0fd2f5514f078c1e574d14773"
+ },
+ "boot_00.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 19488,
+  "length": 14400
+ },
+ "boot_01.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 39216,
+  "length": 12912
+ },
+ "boot_02.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 57648,
+  "length": 12720
+ },
+ "boot_03.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 75600,
+  "length": 13008
+ },
+ "boot_04.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 93744,
+  "length": 12624
+ },
+ "boot_05.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 112704,
+  "length": 12864
+ },
+ "boot_06.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 130464,
+  "length": 12864
+ },
+ "boot_07.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 147984,
+  "length": 12624
+ },
+ "boot_08.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 167520,
+  "length": 12768
+ },
+ "boot_09.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 186576,
+  "length": 12912
+ },
+ "boot_10.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 205680,
+  "length": 13008
+ },
+ "boot_11.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 225264,
+  "length": 12624
+ },
+ "boot_12.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 243600,
+  "length": 13008
+ },
+ "boot_13.wav": {
+  "source": "steps.mp3",
+  "digest": "77e4f3f75a6da22565861b9699d34d89ecd104d8dabb215d6e8059e482fb846c",
+  "trim_samples": 262944,
+  "length": 12864
+ },
+ "stone_roll.wav": {
+  "source": "567249_7108319-hq.mp3",
+  "digest": "6fdc4ecbc4c1140d9354a64575892f57a5d476cf8b8421fdd2daa90a401342e4",
+  "trim_samples": 1536,
+  "length": 137184,
+  "filters": [
+   45.0,
+   8350
+  ],
+  "url": "https://freesound.org/people/iwanPlays/sounds/567249/"
+ },
+ "stone_slide_a.wav": {
+  "source": "802691_13973196-hq.mp3",
+  "digest": "95e0a7b97fd6096565ea7486b53a6e07b4d9bd3eb5995ea155170b96a574146d",
+  "trim_samples": 26400,
+  "length": 90720,
+  "filters": [
+   92.0,
+   7620.0
+  ],
+  "url": "https://freesound.org/people/Vrymaa/sounds/802691/"
+ },
+ "stone_slide_b.wav": {
+  "source": "802691_13973196-hq.mp3",
+  "digest": "95e0a7b97fd6096565ea7486b53a6e07b4d9bd3eb5995ea155170b96a574146d",
+  "trim_samples": 197760,
+  "length": 99360,
+  "filters": [
+   104.0,
+   5750.0
+  ],
+  "url": "https://freesound.org/people/Vrymaa/sounds/802691/"
+ },
+ "stone_bit_a.wav": {
+  "source": "843339_16682330-hq.mp3",
+  "digest": "62c99bed763b6c8cc7c5d75480dbf63ef35b628c7c4cc255dfbf4f71c150802f",
+  "trim_samples": 5285,
+  "length": 19195,
+  "filters": [
+   80.0,
+   9700.0
+  ],
+  "url": "https://freesound.org/people/loganzsound/sounds/843339/"
+ },
+ "stone_bit_b.wav": {
+  "source": "843339_16682330-hq.mp3",
+  "digest": "62c99bed763b6c8cc7c5d75480dbf63ef35b628c7c4cc255dfbf4f71c150802f",
+  "trim_samples": 69088,
+  "length": 18752,
+  "filters": [
+   80.0,
+   10200.0
+  ],
+  "url": "https://freesound.org/people/loganzsound/sounds/843339/"
+ },
+ "stone_bit_c.wav": {
+  "source": "843339_16682330-hq.mp3",
+  "digest": "62c99bed763b6c8cc7c5d75480dbf63ef35b628c7c4cc255dfbf4f71c150802f",
+  "trim_samples": 154131,
+  "length": 25869,
+  "filters": [
+   72.0,
+   9450.0
+  ],
+  "url": "https://freesound.org/people/loganzsound/sounds/843339/"
+ },
+ "stone_bit_d.wav": {
+  "source": "843339_16682330-hq.mp3",
+  "digest": "62c99bed763b6c8cc7c5d75480dbf63ef35b628c7c4cc255dfbf4f71c150802f",
+  "trim_samples": 296245,
+  "length": 24395,
+  "filters": [
+   72.0,
+   9460.0
+  ],
+  "url": "https://freesound.org/people/loganzsound/sounds/843339/"
+ },
+ "stone_heavy.wav": {
+  "source": "703247_13504080-hq.mp3",
+  "digest": "6d812be91eec9ceea5d4ad50ab8d0c290977be7f1a24f5ae25327dec0a94b944",
+  "trim_samples": 672,
+  "length": 56832,
+  "filters": [
+   43.0,
+   1288.0
+  ],
+  "url": "https://freesound.org/people/xkeril/sounds/703247/"
+ }
+}

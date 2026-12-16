@@ -1,0 +1,63 @@
+# Local production records, credentials and machine-specific configuration
+引擎迭代交接.md
+渲染时间记录.md
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+.npmrc
+*.local.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Reproducible or separately installed dependencies
+node_modules/
+runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+/DXR/oidn/
+/微缩世界/assets/moves.zip
+
+# Native compiler products (sources and build recipes are tracked)
+bin/
+build/
+dist/
+*.obj.tmp
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.dll.sha256
+*.exp
+*.lib
+*.dxil
+*.res
+*.onnx
+# Do not ignore *.obj here. The avatar library uses Wavefront meshes.
+
+# User projects and renderer output
+work/
+outputs/
+.studio*/
+.ray-reuse/
+*.partial
+*.tmp
+*.log
+*.blend*
+*.mwf
+*.mwrt
+*.exr
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.zip
+*.7z
+*.bak

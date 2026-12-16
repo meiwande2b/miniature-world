@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>微缩世界 · 预演</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:"Microsoft YaHei UI",system-ui,sans-serif;color:#ecf1f5;background:#0b0e13;font-size:14px}
+body{margin:0;display:grid;height:100dvh;grid-template-rows:54px minmax(0,1fr) 74px}
+nav,footer{display:flex;align-items:center;gap:16px;padding:0 clamp(12px,3vw,54px);background:#12171e;font-variant-numeric:tabular-nums}
+b{display:flex;align-items:center;gap:9px;letter-spacing:1px}nav span{color:#86e5d1}#name{border-left:1px solid #374151;padding-left:16px;color:#b8c7d3;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+small{color:#8ea4b9}main{display:grid;place-items:center;position:relative;overflow:hidden}
+canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+button{cursor:pointer;font:inherit;font-size:13px;background:#202a35;color:#e4e9f0;border-radius:7px;border:1px solid #33414e;white-space:nowrap;padding:7px 12px}
+button:hover,button:focus-visible{border-color:#81e8d1}button:disabled{opacity:.45;cursor:default}
+#start{font-weight:600;color:#072c26;background:#83e5c8;border-color:transparent;min-width:57px}
+#seek{flex:1;accent-color:#82ebcf;cursor:pointer;min-width:24px}
+#count{font:13px Consolas,monospace;white-space:nowrap;color:#b6c8d6}
+#notice{position:absolute;max-width:90%;word-wrap:break-word;color:#a4f1db}
+dialog{border:1px solid #485461;background:#131c25;max-width:min(90vw,620px);padding:26px;border-radius:12px;word-break:break-word;white-space:pre-line;line-height:1.8}
+dialog::backdrop{background:#020508aa}#info{font-size:13px;color:#ced9e3}
+@media(max-width:740px){small,#count{display:none}nav,footer{gap:8px}#name{padding-left:10px;font-size:12px}button{font-size:12px;padding:6px 8px}body{grid-template-rows:46px minmax(0,1fr) 60px}}
+</style></head>
+<body>
+<nav><b><span>◈</span>微缩世界</b><div id="name">场景预演</div><small>左键环绕　滚轮推拉　双击复位</small><button id="about">说明</button></nav>
+<main id="stage"><canvas id="screen" width="1280" height="720"></canvas><div id="notice">准备画面…</div></main>
+<footer><button id="start">播放</button><input id="seek" aria-label="当前帧" type="range" min="0" step="1" value="0"><span id="count"></span><button id="reset">原机位</button><button id="sound">声音</button><button id="full">全屏</button></footer>
+<dialog id="details"><strong>微缩世界 · 场景预演</strong><p id="info"></p><form method="dialog"><button>关闭</button></form></dialog>
+<script>@@RUNTIME@@</script>
+<script>const SHOT=@@DATA@@;</script>
+<script>@@PLAYER@@</script>
+</body></html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<title>微缩世界 · 动力学实验室</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<div class="app" id="app">
+<header>
+ <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 30 9.4 16 17 2 9.4Z" fill="currentColor"/><path d="m2 15.9 14 7.5 14-7.5M2 22.4l14 7.5 14-7.5" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/></svg><b>微缩世界</b><i></i><span>动力学实验室</span></div>
+ <nav id="modes" aria-label="场景"><button data-mode="motion" class="current"><i data-icon="walk"></i>角色动作</button><button data-mode="impact"><i data-icon="impact"></i>结构破坏</button><button data-mode="ground"><i data-icon="water"></i>地形与水</button></nav>
+ <div class="actions"><span class="local"><i></i> 本地运行</span><button data-icon="shot" class="outlined" id="save" title="保存当前画面">截帧</button><button class="icon" id="about" data-icon="help" aria-label="操作与素材说明" title="操作与素材说明"></button></div>
+</header>
+<main>
+ <section class="screen" aria-label="三维视口与时间线">
+ <div id="viewport">
+   <canvas id="scene" tabindex="0" aria-label="三维场景。拖动旋转，滚轮缩放，空格播放"></canvas><canvas id="overlay"></canvas>
+   <div class="heads">
+    <div class="read"><div class="tag"><i></i><span id="source">动作捕捉</span></div><h1 id="subject">快跑急停</h1><div class="mini" id="caption"></div></div>
+    <div class="tools"><div id="fps" class="mini">WEBGL 2</div><span></span><button id="director" data-icon="path" title="镜头轨迹" aria-label="镜头轨迹" aria-expanded="false"></button><button data-icon="camera" id="camera" title="切换跟拍或固定机位" aria-label="切换机位"></button><button id="reset" data-icon="orbit" title="重置视角" aria-label="重置视角"></button><button data-icon="expand" id="expand" title="全屏视口" aria-label="全屏视口"></button></div>
+   </div>
+   <section id="directorPanel" aria-label="镜头关键帧" hidden>
+    <div class="cueHead"><strong>镜头轨迹</strong><span id="pathRead"></span><button id="closeTrack" data-icon="close" title="收起" aria-label="收起镜头轨迹"></button></div>
+    <div class="cueActions">
+     <button id="keyView" title="记录当前帧的机位">记机位</button>
+     <button id="dropView" title="移除当前帧机位">移除</button>
+     <button id="undoView" title="撤销上次修改">撤销</button>
+     <button id="useTrack" aria-pressed="false">启用</button>
+    </div>
+    <div class="opticSettings"><label><input type="checkbox" id="wide">16:9 取景</label><label title="启用多重采样、景深和接触阴影"><input type="checkbox" id="film">景深预览</label></div>
+    <small id="pathHelp"></small>
+   </section>
+   <div class="floatrow"><div id="hint"><i data-icon="drag"></i>拖动旋转<span></span>滚轮缩放<span></span>右键平移</div><div id="feet"><span id="leftFoot">左脚</span><span id="rightFoot">右脚</span></div></div>
+   <div id="busy" role="status"><span class="loader"></span><span id="status">正在载入角色</span></div>
+   <div id="toast" role="status" hidden></div>
+ </div>
+ <div class="transport">
+  <section id="tempoPanel" aria-label="局部慢放" hidden>
+    <div class="cueHead"><strong>局部慢放</strong><span id="tempoDuration"></span><button data-icon="close" id="closeTempo" title="收起" aria-label="收起局部慢放"></button></div>
+    <div class="cueActions" id="rateList">
+      <button data-rate="1">原速</button><button data-rate=".75">0.75×</button><button data-rate=".5">0.5×</button><button data-rate=".25">0.25×</button>
+    </div>
+    <label class="range-label" for="slowWidth">慢放区间<output id="widthRead">0.36 秒</output></label>
+    <input type="range" id="slowWidth" min=".07" max="1.5" step=".01" value=".36">
+    <div class="aimTempo"><span id="atRead"></span><button class="outlined" id="focusTempo">定位到当前帧</button></div>
+    <small id="tempoInfo"></small>
+  </section>
+  <div class="scrub">
+   <div id="tempoBand" hidden><i></i></div>
+   <div class="tickrail" id="ticks"></div>
+   <input type="range" min="0" max="100" value="0" step=".01" id="time" aria-label="时间位置">
+   <div id="flags"></div><div id="views"></div><div id="poseTicks"></div>
+  </div>
+  <div class="row player">
+   <div class="keys"><button class="icon" data-icon="prev" id="prev" title="上一帧  ←" aria-label="上一帧"></button><button data-icon="play" id="play" title="播放或暂停  空格" aria-label="播放或暂停"></button><button class="icon" data-icon="next" id="next" title="下一帧  →" aria-label="下一帧"></button></div>
+   <div class="digits"><b id="now">00:00.00</b><span>/</span><span id="total">00:00.00</span><em></em><span id="frame">1 F</span></div>
+   <div class="right"><button id="jump" class="markerJump" title="跳至下一个动作或碰撞事件"><i></i><span id="nextEvent">下一次触地</span></button><button id="tempo" aria-label="局部慢放" aria-expanded="false" title="局部慢放，会保存在导出数据中"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19a9 9 0 1 1 14 0M6.5 10l1.1.6M17.5 10l-1.1.6M12 6v1.3M15.5 9.5 12 15"/><circle cx="12" cy="15" r="1.35"/></svg><span>局部慢放</span></button><button class="icon" id="volume" data-icon="mute" title="启用碰撞和动作声音" aria-label="声音" aria-pressed="false"></button><button data-icon="loop" class="icon on" title="循环" id="loop" aria-label="循环" aria-pressed="true"></button><div class="speed"><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option></select></div></div>
+  </div>
+ </div>
+ </section>
+ <aside>
+  <div class="asideTitle"><span id="settingsTitle">角色与动作</span><button id="defaults" class="link" data-icon="refresh" title="恢复默认测试参数">重置</button></div>
+  <div id="motionSettings" class="group">
+   <label for="model">角色体型</label><div class="select"><select id="model"></select></div>
+   <label for="action">动作片段</label><div class="select"><select id="action"></select></div>
+   <label>动作对照</label><div id="compare" class="segments"><button id="raw">直接迁移</button><button id="fixed" class="selected">接触修正</button></div>
+  </div>
+  <div class="group" id="physSettings" hidden>
+   <label for="preset">测试场景</label><div class="select"><select id="preset"></select></div>
+   <div id="params"></div>
+   <button class="run" id="run" data-icon="run">重新模拟</button>
+  </div>
+  <div class="group" id="faceSettings" hidden>
+   <h2><i data-icon="layers"></i>表情与眼神</h2>
+   <label for="expression">表情</label><div class="select"><select id="expression"></select></div>
+   <label class="range-label" for="expressAmount">表情混合<output id="amountLabel">78%</output></label>
+   <input type="range" id="expressAmount" min="0" max="100" value="78" step="1">
+   <label for="iris">虹膜颜色</label><div class="select"><select id="iris"></select></div>
+   <label class="range-label" for="luminous">虹膜发光<output id="lightLabel">0.0</output></label>
+   <input type="range" id="luminous" min="0" max="6" value="0" step=".1">
+  </div>
+  <div class="group info" id="measurements">
+   <h2><i data-icon="graph"></i><span id="metricTitle">动作测量</span></h2>
+   <div id="metrics"></div>
+   <div class="summary" id="summary"></div>
+  </div>
+  <details id="poseDesk" hidden>
+   <summary><i data-icon="path"></i><strong>手臂调姿</strong><span id="poseCount"></span><b></b></summary>
+   <div class="editBody">
+    <div class="segments"><button id="lArm">左手</button><button id="rArm" class="selected">右手</button></div>
+    <p id="armHint">拖动手腕上的圆环，或用下方滑杆。转动视角可以调整深度。</p>
+    <div id="armParams"></div>
+    <div class="cueActions"><button id="posePrev" title="前一处调姿">上一处</button><button id="poseNext" title="后一处调姿">下一处</button><button id="poseDelete">移除</button><button id="poseUndo">撤销</button></div>
+    <div class="statusArm"><output id="armFeedback"></output><button class="link" id="poseClear">清除本段</button></div>
+   </div>
+  </details>
+  <div class="group aids">
+   <h2><i data-icon="layers"></i>视图辅助</h2>
+   <div id="motionAids"><label id="showTrail" class="toggle" hidden>跟拍脚印<input id="trailCam" type="checkbox"><span></span></label><label id="showGrip" class="toggle" hidden>跟拍右手握点<input id="grip" type="checkbox"><span></span></label><label class="toggle">骨骼与关节<input id="bones" type="checkbox"><span></span></label><label class="toggle">重心与支撑面<input id="trails" type="checkbox"><span></span></label></div>
+   <div id="physAids" hidden><label class="toggle">碰撞标记<input type="checkbox" id="hits"><span></span></label><label class="toggle">飞沫、碎屑与扬尘<input type="checkbox" checked id="dust"><span></span></label></div>
+  </div>
+  <div class="bottom"><div class="files"><input id="readFile" type="file" accept=".json,application/json" hidden><button data-icon="load" id="load" class="outlined" title="打开本实验室导出的 JSON">打开</button><button data-icon="export" id="export" class="outlined">导出测试数据</button></div><div class="footnote">微缩世界 <span>2.0</span><span>·</span><button id="credits">素材与许可</button></div></div>
+ </aside>
+</main>
+</div>
+<dialog id="dialog">
+ <div class="dialogHead"><h2>动力学实验室</h2><button id="dismiss" class="icon" data-icon="close" aria-label="关闭"></button></div>
+ <article>
+ <h3>查看与对照</h3>
+ <p>拖动旋转，滚轮缩放，按住右键或 Shift 拖动平移。空格播放或暂停，左右键逐帧查看。点击时间轴上的金色标记可以跳到事件发生处。选择扣握提箱时，可勾选跟拍右手握点，逐帧检查握把和手指。面部表演支持调整表情混合、虹膜颜色和发光强度。</p>
+ <p>角色动作来自本地烘焙的三维骨架。对照保留相同机位和时刻。直接迁移只保留源动作，接触修正额外处理脚底、手部和负重。滑速按支撑区间内贴近地面的鞋底采样点计算，穿地取整段最深值。橙线按人体分段质量估算重心轨迹，未计入道具。绿色轮廓圈出当前鞋底离地不超过 5 毫米的支撑点，虚线指向重心投影。快跑和跳跃时投影可以离开这个范围。</p>
+ <p>结构和地形测试在本机运行 Rapier。参数影响的是动画用材料，数值不能用于实际工程。事件来自碰撞求解，浅水波纹、泡沫和飞沫为附加的视觉近似。WebGL2 提供交互预览，离线画质由 Blender 和 Cycles 输出。</p>
+ <h3>手臂调姿</h3>
+ <p>在单人自由动作里展开“手臂调姿”。暂停后拖动左手或右手的圆环，转动机位可从另一个方向调整。滑杆控制腕部位移、肘向和手腕扭转。“过渡半径”是修正向当前时刻前后各延伸的源动作时长。粉色标记可回到对应帧。手臂长度固定，超出手能到达的范围时会标出剩余距离。</p>
+ <p>调姿会改变肩膀、手臂和手指。双手握物时由把手约束控制。手工调姿后，从几个角度检查手和身体有没有穿插。导出的 JSON 包含修正点。</p>
+ <h3>调节动作节奏</h3>
+ <p>跳到一个接触点，点时间轴下的仪表图标，选择 0.5× 或 0.25×，可围绕这一刻平滑减速和恢复。拖动区间改变源动作的覆盖时长。紫色区间随 JSON 保存，机位、角色、道具、粒子和拟音共用这条时间线。拟音保留起音，余响随速度降低。数值面板显示原始模拟时间。最右侧的倍速只影响本次观看。</p>
+ <h3>镜头轨迹</h3>
+ <p>点视口右上角的轨迹按钮，在不同时间调整视角并点“记机位”。启用轨迹后，拖动时间轴或播放即可预览。青色机位标记能跳回对应帧。再拖动或缩放会暂时停用轨迹，以便调整。跟拍和固定机位各自保存一条轨迹，换片段后独立记录。导出测试数据时会带上当前轨迹，离线渲染只套用已启用的轨迹。</p>
+ <h3>镜头与互动</h3><p>打开视口右上的镜头轨迹面板，可切换 16:9 取景、景深预览和记录机位。没有记录时也能导出当前视角。地形与水中的“联动”由脚底带动试验球，横向偏移改为 −0.65 米可观察错开时的结果。</p>
+ <h3>导出</h3><p>截帧保存当前三维视口的 PNG。动作数据包括体型、片段名、接触事件和测量结果。物理数据包括本次配置、完整碰撞事件与刚体回放。用“打开”读回本版导出的 JSON，可恢复片段、时间、参数和镜头。物理场景会从配置重算。在引擎目录运行 <code>python shoot.py scene 文件.json --viewer --audio</code> 可生成 Blender 工程和带声音的独立预演。动作对照开关只在实验室生效，工程采用修正后的动作。长度单位为米，时间单位为秒，Z 轴向上。</p>
+ <h3>素材与许可</h3>
+ <p>人物底模、服装、纹理与形变数据取自 <a href="https://www.makehumancommunity.org/about/license.html" target="_blank" rel="noreferrer">MakeHuman Community</a> 和 MPFB2 数据，采用 CC0 1.0。角色由引擎重新适配、绑定和生成。</p>
+ <p>Motion capture by ACCAD, The Ohio State University, <a href="https://accad.osu.edu/research/motion-lab/mocap-system-and-data" target="_blank" rel="noreferrer">Open Motion Project</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noreferrer">CC BY 3.0</a>. Resampled and retargeted, with contact edits and secondary motion.</p>
+ <p>预听采用 CC0 录音及音效，包括 <a href="https://freesound.org/people/sturmankin/sounds/272301/" target="_blank" rel="noreferrer">sturmankin</a>、<a href="https://kenney.nl/assets/impact-sounds" target="_blank" rel="noreferrer">Kenney</a>、<a href="https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx" target="_blank" rel="noreferrer">rubberduck</a>、<a href="https://opengameart.org/content/water-splash-and-sand-footsteps" target="_blank" rel="noreferrer">Peludo</a> 和 <a href="https://opengameart.org/content/glass-break" target="_blank" rel="noreferrer">Till Behrend</a> 的作品。石料预听选自 <a href="https://freesound.org/people/loganzsound/sounds/843339/" target="_blank" rel="noreferrer">loganzsound</a> 与 <a href="https://freesound.org/people/xkeril/sounds/703247/" target="_blank" rel="noreferrer">xkeril</a>。</p>
+ <details><summary>Rapier 3D · Apache License 2.0</summary><pre>@@LICENSE@@</pre></details>
+ </article>
+</dialog>
+<script>@@RUNTIME@@</script>
+<script>const ASSETS=@@LIBRARY@@; const SAMPLES=@@FOLEY@@; const WORKER_SOURCE="@@WORKER@@";</script>
+<script>@@APP@@</script>
+</body></html>
