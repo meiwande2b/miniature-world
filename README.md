@@ -4,7 +4,7 @@
 
 ## 用 Codex 调用引擎
 
-换电脑时带上整个仓库（包括隐藏目录 `.agents`）。用 Codex 把含有本文件和 [AGENTS.md](AGENTS.md) 的目录作为项目打开，开启新会话。[微缩世界技能](.agents/skills/miniature-world/SKILL.md) 随项目提供，无须装到用户目录。可直接说“用自研引擎”，也可输入 `$miniature-world`。首次只验证时说“用自研引擎列出可用动作和共用底模，不渲染”。
+换电脑时带上整个仓库（包括隐藏目录 `.agents`）。用 Codex 把含有本文件和 [AGENTS.md](AGENTS.md) 的目录作为项目打开，开启新会话。[微缩世界技能](.agents/skills/miniature-world/SKILL.md) 随项目提供，正文也随项目指令加载，无须装到用户目录。可直接说“用自研引擎”，也可输入 `$miniature-world`。首次只验证时说“用自研引擎列出可用动作和共用底模，不渲染”。
 
 从仓库外层的工作区发起任务时，外层不会向下发现所有子项目。可在外层的 `AGENTS.md` 加一句“每次使用自研引擎前先读 `引擎目录名/.agents/skills/miniature-world/SKILL.md` 全文”，把目录名换成实际相对路径。
 

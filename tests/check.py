@@ -49,6 +49,7 @@ def check_tree():
             raise ValueError(f"Missing or oversized file: {rel}")
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(check_source, files))
+    run(sys.executable, ROOT / ".agents/skills/miniature-world/scripts/sync_guide.py")
     run("node", "-e", "const b=require('./微缩世界/browser.cjs'); b.driver(); b.resolve('ws');"
         "b.resolve('@dimforge/rapier3d-compat')")
     out = run(sys.executable, ENGINE / "shoot.py", "studio4", "act", "--list", stdout=subprocess.PIPE)
