@@ -2,6 +2,12 @@
 
 一个在 Windows 本地运行的三维动画工作室。用可编辑的工程描述角色、动作、道具、相机与声音，在 WebGL2 中排演，再按需要用 StudioRay 做硬件光追。工作室支持微缩世界 4.0 和旧版 3.0 工程。
 
+## 用 Codex 调用引擎
+
+换电脑时带上整个仓库（包括隐藏目录 `.agents`）。用 Codex 把含有本文件和 [AGENTS.md](AGENTS.md) 的目录作为项目打开，开启新会话。[微缩世界技能](.agents/skills/miniature-world/SKILL.md) 随项目提供，无须装到用户目录。可直接说“用自研引擎”，也可输入 `$miniature-world`。首次只验证时说“用自研引擎列出可用动作和共用底模，不渲染”。
+
+从仓库外层的工作区发起任务时，外层不会向下发现所有子项目。可在外层的 `AGENTS.md` 加一句“每次使用自研引擎前先读 `引擎目录名/.agents/skills/miniature-world/SKILL.md` 全文”，把目录名换成实际相对路径。
+
 ## 从新目录启动
 
 使用 Windows x64、Python 3.11 或更高版本、Node.js 22.12 或更高版本、Chrome 或 Edge。视频编码另外需要 PATH 中的 FFmpeg 和 FFprobe。以下 PowerShell 命令在仓库根目录运行。
@@ -22,11 +28,12 @@ $mw = ".\微缩世界\shoot.py"
 Start-Process ".\work\studio.html"
 ```
 
-也可以直接从动作编排开始，在本机导出工程和三张预览图。
+新建双人排演时可直接选用共用底模，保存动作检查结果和三张预览图。下例要求一个新目录，`--miniature` 采用固定远景素棚。已有工程请按技能中的保留机位步骤操作。
 
 ```powershell
-& $py $mw studio4 act "8秒，乙先手，步法为主，编号12" --out ".\work\take.mw4.json"
-& $py $mw studio4 preview ".\work\take.mw4.json" --backend WEBGL --width 960 --frames 1 48 96 --out ".\work\preview"
+$take = ".\work\duet-01"
+& $py .\.agents\skills\miniature-world\scripts\rehearse.py "6秒，甲先手，步法为主，编号12" --out $take --miniature
+& $py $mw studio4 preview "$take\take.mw4.json" --backend WEBGL --width 960 --frames 1 90 180 --cache "$take\cache" --out "$take\preview"
 ```
 
 ## StudioRay 光追
@@ -37,7 +44,7 @@ Start-Process ".\work\studio.html"
 .\DXR\build-studio.ps1
 .\DXR\bin\StudioRay.exe --probe
 & $py tests/check.py --dxr --studio
-& $py $mw studio4 preview ".\work\take.mw4.json" --backend DXR --tier cinema --denoise native --samples 32 --frames 48 --out ".\work\light"
+& $py $mw studio4 preview "$take\take.mw4.json" --backend DXR --tier cinema --denoise native --samples 32 --frames 48 --cache "$take\cache" --out "$take\light"
 ```
 
 - 需要外部降噪时将 `MINI_OIDN` 指向含 Open Image Denoise 2 动态库的绝对目录。内置滤镜可直接使用。EXR 保持独立输出。

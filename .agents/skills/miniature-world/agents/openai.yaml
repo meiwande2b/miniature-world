@@ -1,0 +1,6 @@
+interface:
+  display_name: "微缩世界 4.0"
+  short_description: "用自研引擎复用人物底模、换装与动作，排演小人世界并检查电影光追"
+  default_prompt: "请用 $miniature-world 先读引擎用法，复用现有人物和动作能力，按本次需求完成排演与检查。"
+policy:
+  allow_implicit_invocation: true
